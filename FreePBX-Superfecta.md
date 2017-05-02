@@ -2,7 +2,7 @@
 When you install CallerLookup on a FreePBX distro, a new source in the Admin > CID Superfecta > Scheme will become available named 'CallerLookup'
 
 # Configuration
-If you add CallerLookup to a Superfeca scheme you will be presented with a form 
+If you add CallerLookup to a Superfeca scheme you can click the configuration icon which shows the Configuration Form.  The form contains the following fields;
 
 #### Google Account
 * Email
